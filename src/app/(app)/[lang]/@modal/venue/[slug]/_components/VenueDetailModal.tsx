@@ -439,6 +439,7 @@ export function VenueDetailModal({ slug }: { slug: string }) {
       <Panel
         isDesktop={isDesktop}
         onClose={onClose}
+        disablePointerDismissal
         header={
           <div className="flex items-start justify-between gap-3 px-5 pt-5">
             <PanelTitle isDesktop={isDesktop} className="sr-only">
@@ -463,6 +464,7 @@ export function VenueDetailModal({ slug }: { slug: string }) {
       <Panel
         isDesktop={isDesktop}
         onClose={onClose}
+        disablePointerDismissal
         header={
           <VenueDetailSkeletonHeader
             isDesktop={isDesktop}
@@ -518,6 +520,7 @@ export function VenueDetailModal({ slug }: { slug: string }) {
       isDesktop={isDesktop}
       onClose={onClose}
       bodyRef={bodyRef}
+      disablePointerDismissal
       header={
         <header className="flex items-start justify-between gap-3 px-5 py-4">
           <div>
