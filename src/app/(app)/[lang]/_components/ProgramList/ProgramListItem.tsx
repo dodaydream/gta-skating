@@ -67,7 +67,7 @@ export function ProgramListItem({
           {program.name}
         </ItemTitle>
       </ItemContent>
-      <ItemFooter className="text-xs text-muted-foreground">
+      <ItemFooter className="min-w-0 text-xs text-muted-foreground">
         <span className="min-w-0 flex-1 truncate">
           {venue.name}&nbsp;·&nbsp;
           {distance !== null && (
